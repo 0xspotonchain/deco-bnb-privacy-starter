@@ -1,0 +1,30 @@
+{
+  "chainId": 97,
+  "contract": "0x5f1dF574015C9D044b4C9Ef658cD55aFcC13D783",
+  "deployTx": "0xa9b0c666400224699cc4d2e7c7f3221b15043a5cad2c16135410f24f1f6df4df",
+  "block": 151370974,
+  "gasUsed": "671676",
+  "status": 1,
+  "codeBytes": 2509,
+  "employer": "0xF1d949ed9B0b62508203AB0B91Bf01E73309Ad31",
+  "protocolId": "10001",
+  "explorer": "https://testnet.bscscan.com/address/0x5f1dF574015C9D044b4C9Ef658cD55aFcC13D783",
+  "txExplorer": "https://testnet.bscscan.com/tx/0xa9b0c666400224699cc4d2e7c7f3221b15043a5cad2c16135410f24f1f6df4df",
+  "balanceAfter_tBNB": "0.0003910779",
+  "deployedAtGMT7": "2026-12-30T04:09:22.518 GMT+7",
+  "batchId": "0xf8e47aefcb6c5f798913e07a274cd18e53ee181923b4208fe3fa7d6666f97cb2",
+  "entryIndex": 0,
+  "recipient": "0x49a2E10221b2e3D25225cDbf489Ab728854a36a2",
+  "amountHandle": "0xb3cf4db3eabf6e96ae5001c166f640c4d39521dfd50000000000000000610500",
+  "claimed": false,
+  "addEntryTx": "0xd9e705ba8269a0bcd8f65214a57c14ffe22948f73c38ff20abd63e38a3391691",
+  "addEntryTxExplorer": "https://testnet.bscscan.com/tx/0xd9e705ba8269a0bcd8f65214a57c14ffe22948f73c38ff20abd63e38a3391691",
+  "addEntryGasUsed": "417545",
+  "encryptedAmount": "123456",
+  "decrypted": {
+    "type": "uint64",
+    "value": "123456",
+    "handle": "0xb3cf4db3eabf6e96ae5001c166f640c4d39521dfd50000000000000000610500"
+  },
+  "questBalance_tBNB": "0.0005"
+}
