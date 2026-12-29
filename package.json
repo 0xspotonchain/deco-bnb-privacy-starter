@@ -1,0 +1,1 @@
+{"name":"deco-bnb-privacy-starter","private":true,"scripts":{"status":"node src/rpc.js","test":"node --test"},"type":"module","version":"0.1.0"}
